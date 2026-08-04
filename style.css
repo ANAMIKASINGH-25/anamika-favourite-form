@@ -1,0 +1,731 @@
+/*=========================================
+    ANAMIKA FORM
+    Professional UI
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:30px;
+
+overflow-x:hidden;
+
+background:linear-gradient(-45deg,
+#ff9a9e,
+#fad0c4,
+#fbc2eb,
+#a18cd1);
+
+background-size:400% 400%;
+
+animation:bgAnimation 12s ease infinite;
+
+position:relative;
+
+}
+
+@keyframes bgAnimation{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+.container{
+
+width:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+}
+
+.login-box{
+
+width:420px;
+
+padding:40px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(18px);
+
+border-radius:30px;
+
+border:1px solid rgba(255,255,255,.4);
+
+box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+text-align:center;
+
+animation:popup .8s ease,
+floating 4s ease-in-out infinite;
+
+}
+.avatar{
+
+display:flex;
+
+justify-content:center;
+
+margin-bottom:20px;
+
+}
+
+.avatar img{
+
+width:140px;
+
+height:140px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:5px solid white;
+
+box-shadow:0 0 25px hotpink;
+
+transition:.4s;
+
+animation:floating 4s ease-in-out infinite;
+
+}
+
+.avatar img:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 40px deeppink;
+
+}
+
+.login-box h1{
+
+font-size:38px;
+
+color:white;
+
+margin-bottom:10px;
+
+text-shadow:0 0 20px hotpink;
+
+animation:glow 2s infinite;
+
+}
+
+#typing{
+
+color:white;
+
+font-size:16px;
+
+font-weight:500;
+
+height:30px;
+
+margin-bottom:25px;
+
+letter-spacing:1px;
+
+}
+
+.footer{
+
+margin-top:20px;
+
+color:white;
+
+font-size:14px;
+
+}
+
+.footer b{
+
+color:white;
+
+}
+/*==============================
+    LOGIN INPUTS
+==============================*/
+
+.login-box input{
+
+width:100%;
+
+padding:16px;
+
+margin:12px 0;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+background:rgba(255,255,255,.95);
+
+font-size:16px;
+
+transition:.35s;
+
+color:#333;
+
+}
+
+.login-box input::placeholder{
+
+color:#777;
+
+}
+
+.login-box input:focus{
+
+transform:scale(1.02);
+
+box-shadow:0 0 15px deeppink;
+
+}
+
+.login-box button{
+
+width:100%;
+
+padding:16px;
+
+margin-top:20px;
+
+border:none;
+
+border-radius:15px;
+
+background:linear-gradient(90deg,#ff1493,#ff69b4);
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.login-box button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 25px rgba(255,20,147,.5);
+
+}
+
+.login-box button:active{
+
+transform:scale(.98);
+
+}
+/*==============================
+      FORM PAGE
+==============================*/
+
+.form-container{
+
+width:100%;
+
+max-width:760px;
+
+padding:35px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(18px);
+
+border-radius:30px;
+
+border:1px solid rgba(255,255,255,.35);
+
+box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+animation:popup .8s ease,
+floating 4s ease-in-out infinite;
+
+}
+
+.form-container h1{
+
+text-align:center;
+
+font-size:35px;
+
+color:white;
+
+margin-bottom:10px;
+
+text-shadow:0 0 20px hotpink;
+
+}
+
+.form-container p{
+
+text-align:center;
+
+color:white;
+
+margin-bottom:20px;
+
+font-size:15px;
+
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea{
+
+width:100%;
+
+padding:15px;
+
+margin:12px 0;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+font-size:16px;
+
+background:rgba(255,255,255,.95);
+
+transition:.35s;
+
+}
+
+.form-container textarea{
+
+resize:none;
+
+min-height:130px;
+
+}
+
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus{
+
+transform:scale(1.02);
+
+box-shadow:0 0 15px deeppink;
+
+}
+
+.form-container button{
+
+width:100%;
+
+padding:16px;
+
+margin-top:20px;
+
+border:none;
+
+border-radius:15px;
+
+background:linear-gradient(90deg,#ff1493,#ff69b4);
+
+color:white;
+
+font-size:20px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.form-container button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 25px rgba(255,20,147,.5);
+
+}
+/*================================
+      PROGRESS BAR
+================================*/
+
+.progress-box{
+
+text-align:center;
+
+margin-bottom:25px;
+
+}
+
+.progress-box h3{
+
+color:white;
+
+margin-bottom:10px;
+
+font-size:22px;
+
+}
+
+progress{
+
+width:100%;
+
+height:18px;
+
+border-radius:20px;
+
+overflow:hidden;
+
+accent-color:#ff1493;
+
+}
+
+#progressText{
+
+margin-top:10px;
+
+color:white;
+
+font-weight:600;
+
+font-size:15px;
+
+}
+
+/*================================
+     WELCOME SECTION
+================================*/
+
+.top-section{
+
+text-align:center;
+
+margin-bottom:25px;
+
+}
+
+.profile{
+
+display:flex;
+
+justify-content:center;
+
+margin-bottom:15px;
+
+}
+
+.profile img{
+
+width:95px;
+
+height:95px;
+
+border-radius:50%;
+
+border:4px solid white;
+
+box-shadow:0 0 20px hotpink;
+
+object-fit:cover;
+
+animation:floating 4s ease-in-out infinite;
+
+}
+
+#welcomeUser{
+
+font-size:30px;
+
+color:white;
+
+text-shadow:0 0 15px hotpink;
+
+margin-bottom:8px;
+
+}
+
+.form-subtitle{
+
+color:white;
+
+font-size:15px;
+
+}
+/*================================
+      ANIMATIONS
+================================*/
+
+.bg-heart{
+
+position:fixed;
+
+top:-60px;
+
+pointer-events:none;
+
+z-index:-1;
+
+animation:heartFall linear forwards;
+
+}
+
+@keyframes heartFall{
+
+0%{
+
+transform:translateY(-10vh) rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(110vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes popup{
+
+0%{
+
+transform:scale(.7);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+@keyframes floating{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes glow{
+
+0%{
+
+text-shadow:0 0 5px white;
+
+}
+
+50%{
+
+text-shadow:0 0 25px hotpink;
+
+}
+
+100%{
+
+text-shadow:0 0 5px white;
+
+}
+
+}
+
+/*===============================
+      MOBILE
+===============================*/
+
+@media(max-width:768px){
+
+body{
+
+padding:15px;
+
+}
+
+.login-box,
+.form-container{
+
+width:100%;
+
+padding:25px;
+
+}
+
+.avatar img{
+
+width:110px;
+
+height:110px;
+
+}
+
+.login-box h1,
+.form-container h1{
+
+font-size:28px;
+
+}
+
+input,
+select,
+textarea,
+button{
+
+font-size:15px;
+
+}
+
+}
+/*==========================
+      THANK YOU PAGE
+==========================*/
+
+.thankyou-box{
+
+max-width:650px;
+
+width:100%;
+
+padding:40px;
+
+text-align:center;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(20px);
+
+border-radius:30px;
+
+box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+border:1px solid rgba(255,255,255,.35);
+
+animation:popup .8s ease,
+floating 4s ease-in-out infinite;
+
+}
+
+.thankyou-box h1{
+
+font-size:45px;
+
+color:white;
+
+text-shadow:0 0 20px hotpink;
+
+margin-bottom:20px;
+
+}
+
+.thankyou-box h2{
+
+color:white;
+
+margin-bottom:15px;
+
+font-size:30px;
+
+}
+
+.thankyou-box p{
+
+color:white;
+
+font-size:18px;
+
+line-height:30px;
+
+margin-bottom:30px;
+
+}
+
+.thankyou-box button{
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:15px;
+
+background:linear-gradient(90deg,#ff1493,#ff69b4);
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+.thankyou-box button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 25px rgba(255,20,147,.5);
+
+}
